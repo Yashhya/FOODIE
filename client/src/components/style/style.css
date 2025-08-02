@@ -1,0 +1,93 @@
+.tablecart{
+    background-color:rgb(7, 122, 160);
+}
+.fullpage{
+    background-color: rgb(255, 185, 185);
+}
+.tableadmin{
+    background-color:rgb(7, 122, 160);
+    text-align: center;
+    
+}
+
+.header{
+    background-color:rgb(7, 122, 160);
+    color: rgb(0, 0, 0);
+    text-align:right;
+    font-size: 25px;
+    font-family:cursive;
+}
+.container{
+    width: 100%;
+    padding: 12px;
+    margin: auto;
+    text-align:center;
+}
+.imgcontainer{
+    text-align: center;
+    margin: 25px 0px 12px 0px;
+}
+img.avatarlogin{
+    width: 6.5%;
+}
+img.avatar{
+    width: 15%;
+    border-radius: 50%;
+}
+input[type=text],input[type=password]{
+    width: 50%;
+    display: inline-block;
+    padding: 12px;
+    margin:8px 0px;
+    box-sizing: border-box;
+}
+button{
+    background-color: rgb(40, 40, 40);
+    color: rgb(0, 255, 255);
+    font-size: larger;
+    padding: 13px 20px;
+    margin: 8px 0px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+button:hover{
+    opacity: 0.7;
+    
+}
+a{
+    display: block;
+    text-decoration: none;
+    color: rgb(201, 19, 2);
+}
+.menu{
+    text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.card{
+    display:inline-block;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,2);
+    transition: 0.3s;
+    background-color: rgb(127, 129, 129);
+}
+img.icon{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+.card:hover{
+    box-shadow: 0 50px 50px 0 rgba(0, 0, 0, 0.8);
+    background-color: rgb(0, 181, 181);
+}
+.container-card{
+    padding: 2px 16px;
+    text-align: center;
+}
+table{
+    width: 100%;
+    padding: 10px;
+
+}
